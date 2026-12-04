@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: Research Engineer at AT&T Labs
+subtitle: Data Scientist at AT&T Labs
 intro: I develop machine learning and measurement methods for wireless networks, with a focus on predicting how LTE and 5G configuration changes affect network performance.
 description: Changhan Ge works on machine learning for cellular network optimization and measurement methods for wireless systems.
 keywords: wireless systems, cellular networks, mmWave, mobile computing, network optimization

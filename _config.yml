@@ -8,7 +8,7 @@ middle_name: #
 last_name: Ge
 email: chge [at] cs [dot] utexas [dot] edu
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Changhan Ge is a research engineer working on wireless networking, mobile systems, and data-driven network optimization.
+  Changhan Ge is a data scientist at AT&T Labs working on wireless networking, mobile systems, and data-driven network optimization.
 footer_text: >
   Research in wireless networking, mobile computing, and intelligent network operations.
 keywords: wireless networking, mobile computing, cellular networks, mmWave, network optimization, Changhan Ge
