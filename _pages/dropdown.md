@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Others
+title: Personal
 nav: true
 nav_order: 6
 dropdown: true

@@ -2,7 +2,7 @@
     <header>
 
       <!-- Nav Bar -->
-      <nav id="navbar" class="navbar navbar-light navbar-expand-sm {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}">
+      <nav id="navbar" class="navbar navbar-light navbar-expand-sm {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}" aria-label="Main navigation">
         <div class="container">
           <a class="navbar-brand title" href="{{ '/' | relative_url }}" aria-label="{{ site.first_name }} {{ site.last_name }} — home">
             <span class="brand-name">{{ site.first_name }} {{ site.last_name }}</span>
@@ -26,11 +26,7 @@
 
               <!-- About -->
               <li class="nav-item {% if page.permalink == '/' %}active{% endif %}">
-                <a class="nav-link" href="{{ '/' | relative_url }}">{{ about_title }}
-                  {%- if page.permalink == '/' -%}
-                  <span class="sr-only">(current)</span>
-                  {%- endif -%}
-                </a>
+                <a class="nav-link" href="{{ '/' | relative_url }}"{% if page.permalink == '/' %} aria-current="page"{% endif %}>{{ about_title }}</a>
               </li>
               {% if site.blog_nav_title %}
               <!-- Blog -->
@@ -59,22 +55,21 @@
                   {%- if child.title == 'divider' %}
                   <div class="dropdown-divider"></div>
                   {%- else %}
-                  <a class="dropdown-item" href="{{ child.permalink | relative_url }}">{{ child.title }}</a>
+                  <a class="dropdown-item" href="{{ child.permalink | relative_url }}"{% if page.permalink == child.permalink %} aria-current="page"{% endif %}>{{ child.title }}</a>
                   {%- endif -%}
                   {% endfor %}
                 </div>
               </li>
               {%- else %}
               <li class="nav-item {% if page.title == p.title %}active{% endif %}">
-                <a class="nav-link" href="{{ p.url | relative_url }}">{{ p.title }}
-                  {%- if page.title == p.title -%}
-                  <span class="sr-only">(current)</span>
-                  {%- endif -%}
-                </a>
+                <a class="nav-link" href="{{ p.url | relative_url }}"{% if page.url == p.url %} aria-current="page"{% endif %}>{{ p.title }}</a>
               </li>
               {%- endif -%}
               {%- endif -%}
               {% endfor -%}
+              <li class="nav-item">
+                <a class="nav-link" href="{{ '/assets/pdf/CGe_cv.pdf' | relative_url }}">CV <span class="sr-only">(PDF)</span></a>
+              </li>
               {%- if site.enable_darkmode %}
 
               <!-- Toogle theme mode -->

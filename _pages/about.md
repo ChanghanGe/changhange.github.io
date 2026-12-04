@@ -3,16 +3,13 @@ layout: about
 title: About
 permalink: /
 subtitle: Research Engineer at AT&T Labs
-description: Research engineer working on wireless networking, mobile computing, and data-driven network optimization.
+intro: I develop machine learning and measurement methods for wireless networks, with a focus on predicting how LTE and 5G configuration changes affect network performance.
+description: Changhan Ge works on machine learning for cellular network optimization and measurement methods for wireless systems.
 keywords: wireless systems, cellular networks, mmWave, mobile computing, network optimization
 
 profile:
-  align: right
   image: chge_profile.jpg
-  image_circular: false
-  address: >
-    <p><strong>AT&amp;T Labs</strong></p>
-    <p>Bedminster, New Jersey</p>
+  location: Bedminster, New Jersey
 
 news: false
 latest_posts: false
@@ -22,50 +19,45 @@ social: false
 
 <section class="research-section" aria-labelledby="research-heading">
   <div class="section-heading">
-    <span class="section-index">01</span>
-    <div>
-      <p class="section-label">Research focus</p>
-      <h2 id="research-heading">From radio signals to operational networks</h2>
-    </div>
+    <h2 id="research-heading">Selected research</h2>
+    <a class="section-link" href="{{ '/publications/' | relative_url }}">All publications</a>
   </div>
-  <div class="focus-grid">
-    <article class="focus-card">
-      <span class="focus-number">01</span>
-      <h3>Wireless systems</h3>
-      <p>Measurement and optimization for mmWave, satellite, and high-mobility links.</p>
+
+  <div class="research-grid">
+    <article class="research-card">
+      <p class="research-topic">Cellular network optimization</p>
+      <h3><a href="{{ '/publications/' | relative_url }}#10.1145/3570361.3613256">Chroma</a></h3>
+      <p class="research-summary">Learns from past configuration changes to identify settings that can improve performance under similar network conditions.</p>
+      <p class="research-venue">ACM MobiCom · 2023</p>
     </article>
-    <article class="focus-card">
-      <span class="focus-number">02</span>
-      <h3>Network intelligence</h3>
-      <p>Data-driven methods that explain performance and guide configuration decisions.</p>
+
+    <article class="research-card">
+      <p class="research-topic">RF propagation modeling</p>
+      <h3><a href="{{ '/publications/' | relative_url }}#park2026diffusion2">Diffusion2</a></h3>
+      <p class="research-summary">Uses diffusion models to predict radio signal strength from 3D point clouds, from Wi-Fi to millimeter-wave frequencies.</p>
+      <p class="research-venue">CVPR Findings · 2026</p>
     </article>
-    <article class="focus-card">
-      <span class="focus-number">03</span>
-      <h3>Mobile computing</h3>
-      <p>Practical systems that connect physical environments, devices, and user experience.</p>
+
+    <article class="research-card">
+      <p class="research-topic">mmWave channel estimation</p>
+      <h3><a href="{{ '/publications/' | relative_url }}#10.1145/3565287.3610252">2ACE</a></h3>
+      <p class="research-summary">Uses measurements at multiple resolutions to estimate millimeter-wave channels on commodity 60 GHz Wi-Fi devices.</p>
+      <p class="research-venue">ACM MobiHoc · 2023</p>
     </article>
   </div>
 </section>
 
 <section class="bio-section" aria-labelledby="bio-heading">
   <div class="section-heading">
-    <span class="section-index">02</span>
-    <div>
-      <p class="section-label">Background</p>
-      <h2 id="bio-heading">Research grounded in deployed systems</h2>
-    </div>
+    <h2 id="bio-heading">Background</h2>
   </div>
+
   <div class="bio-grid">
     <div class="bio-copy">
-      <p>I am a Research Engineer at <a href="https://about.att.com/sites/labs">AT&amp;T Labs</a> in Bedminster, New Jersey. My work centers on wireless networking, mobile computing, and analytics for next-generation cellular networks.</p>
-      <p>I received my Ph.D. in Computer Science from <a href="https://www.utexas.edu/">The University of Texas at Austin</a> in 2025. At the <a href="https://wncg.org/">Wireless Networking and Communications Group</a>, I worked with <a href="https://www.cs.utexas.edu/~lili/">Prof. Lili Qiu</a> and <a href="https://sites.google.com/view/sanjay-shakkottai/home">Prof. Sanjay Shakkottai</a>.</p>
-      <p>Before UT Austin, I earned an M.Sc. in Electrical Engineering from <a href="https://www.ucsd.edu/">UC San Diego</a>, where I worked with <a href="http://xyzhang.ucsd.edu/">Prof. Xinyu Zhang</a>, and a B.Eng. with honors in Network Engineering from <a href="https://en.uestc.edu.cn/">UESTC</a>.</p>
+      <p>At <a href="https://about.att.com/sites/labs">AT&amp;T Labs</a>, I work on data-driven methods for operating cellular networks. My doctoral research at <a href="https://www.utexas.edu/">UT Austin</a> focused on automated configuration tuning and performance optimization in cellular networks.</p>
+      <p>I completed my Ph.D. in the <a href="https://wncg.org/">Wireless Networking and Communications Group</a>, advised by <a href="https://www.cs.utexas.edu/~lili/">Lili Qiu</a> and <a href="https://sites.google.com/view/sanjay-shakkottai/home">Sanjay Shakkottai</a>. During my master’s at UC San Diego, I worked with <a href="https://xyzhang.ucsd.edu/">Xinyu Zhang</a> on millimeter-wave systems.</p>
     </div>
-    <ol class="career-list" aria-label="Career milestones">
-      <li>
-        <span class="career-year">Present</span>
-        <div><strong>Research Engineer</strong><span>AT&amp;T Labs</span></div>
-      </li>
+    <ol class="career-list" aria-label="Education">
       <li>
         <span class="career-year">2025</span>
         <div><strong>Ph.D., Computer Science</strong><span>UT Austin</span></div>
@@ -76,14 +68,8 @@ social: false
       </li>
       <li>
         <span class="career-year">2018</span>
-        <div><strong>B.Eng., Network Engineering</strong><span>UESTC</span></div>
+        <div><strong>B.Eng. with honors, Network Engineering</strong><span>UESTC</span></div>
       </li>
     </ol>
   </div>
-</section>
-
-<section class="next-step" aria-labelledby="next-heading">
-  <p class="section-label">Selected output</p>
-  <h2 id="next-heading">Research across cellular, mmWave, and satellite networks.</h2>
-  <a href="{{ '/publications/' | relative_url }}">Browse the publication record <span aria-hidden="true">→</span></a>
 </section>

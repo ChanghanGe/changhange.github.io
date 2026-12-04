@@ -3,11 +3,11 @@
  ******************************************************************************/
 
 :root {
-  --global-bg-color: #dce9f0;
+  --global-bg-color: #f4f6f8;
   --global-code-bg-color: #{$code-bg-color-light};
   --global-text-color: #31404a;
   --global-heading-color: #1f2c35;
-  --global-text-color-light: #647580;
+  --global-text-color-light: #52636e;
   --global-theme-color: #742f3d;
   --global-theme-color-strong: #57212c;
   --global-theme-shadow: rgba(87, 33, 44, 0.12);
@@ -19,8 +19,8 @@
   --global-distill-app-color: #{$grey-color};
   --global-divider-color: rgba(31, 44, 53, 0.12);
   --global-divider-color-strong: rgba(31, 44, 53, 0.26);
-  --global-card-bg-color: #e8f1f5;
-  --global-nav-bg: rgba(220, 233, 240, 0.94);
+  --global-card-bg-color: #ffffff;
+  --global-nav-bg: rgba(244, 246, 248, 0.96);
   --global-accent-color: #742f3d;
   --global-accent-soft: rgba(116, 47, 61, 0.055);
   --global-cta-bg: #263640;
@@ -62,8 +62,8 @@ html[data-theme='dark'] {
   --global-text-color: #cfdae0;
   --global-heading-color: #e8f1f5;
   --global-text-color-light: #8fa0aa;
-  --global-theme-color: #bd7480;
-  --global-theme-color-strong: #d79aa4;
+  --global-theme-color: #d79aa4;
+  --global-theme-color-strong: #edb3bd;
   --global-theme-shadow: rgba(77, 20, 31, 0.2);
   --global-hover-color: #d79aa4;
   --global-hover-text-color: #{$white-color};
@@ -75,7 +75,7 @@ html[data-theme='dark'] {
   --global-divider-color-strong: rgba(220, 233, 240, 0.23);
   --global-card-bg-color: #17242c;
   --global-nav-bg: rgba(17, 26, 32, 0.94);
-  --global-accent-color: #bd7480;
+  --global-accent-color: #d79aa4;
   --global-accent-soft: rgba(189, 116, 128, 0.045);
   --global-cta-bg: #17242c;
   --global-card-shadow: 0 16px 42px rgba(0, 0, 0, 0.2);

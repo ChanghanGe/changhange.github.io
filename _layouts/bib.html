@@ -27,9 +27,9 @@
         </div>
 
         <!-- Entry bib key -->
-        <div id="{{entry.key}}" class="col-sm-8">
+        <div id="{{ entry.key | escape }}" class="col-sm-10 paper-entry">
         <!-- Title -->
-        <div class="title">{{entry.title}}</div>
+        <h3 class="title">{{ entry.title }}</h3>
         <!-- Author -->
         <div class="author">
         {% assign author_array_size = entry.author_array | size %}
@@ -141,62 +141,71 @@
         {%- endif -%}
 
           <!-- Links/Buttons -->
-          <div class="links">
-          {%- if entry.abstract %}
-            <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
-          {%- endif %}
+          <div class="paper-actions">
           {%- if entry.arxiv %}
-            <a href="http://arxiv.org/abs/{{ entry.arxiv }}" class="btn btn-sm z-depth-0" role="button">arXiv</a>
-          {%- endif %}
-          {%- if entry.bibtex_show %}
-            <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
+            <a href="https://arxiv.org/abs/{{ entry.arxiv }}">arXiv</a>
           {%- endif %}
           {%- if entry.url %}
-            <a href="{{ entry.url }}" class="btn btn-sm z-depth-0" role="button">URL</a>
+            <a href="{{ entry.url }}">Paper</a>
           {%- endif %}
           {%- if entry.pdf %}
             {% if entry.pdf contains '://' -%}
-            <a href="{{ entry.pdf }}" class="btn btn-sm z-depth-0" role="button">PDF</a>
+            <a href="{{ entry.pdf }}">PDF</a>
             {%- else -%}
-            <a href="{{ entry.pdf | prepend: '/assets/pdf/' | relative_url }}" class="btn btn-sm z-depth-0" role="button">PDF</a>
+            <a href="{{ entry.pdf | prepend: '/assets/pdf/' | relative_url }}">PDF</a>
             {%- endif %}
           {%- endif %}
           {%- if entry.patent %}
             {% if entry.patent contains '://' -%}
-            <a href="{{ entry.patent }}" class="btn btn-sm z-depth-0" role="button">Patent</a>
+            <a href="{{ entry.patent }}">Patent</a>
             {%- else -%}
-            <a href="{{ entry.patent | prepend: '/assets/pdf/' | relative_url }}" class="btn btn-sm z-depth-0" role="button">Patent</a>
+            <a href="{{ entry.patent | prepend: '/assets/pdf/' | relative_url }}">Patent</a>
             {%- endif %}
           {%- endif %}
           {%- if entry.supp %}
             {% if entry.supp contains '://' -%}
-            <a href="{{ entry.supp }}" class="btn btn-sm z-depth-0" role="button">Supp</a>
+            <a href="{{ entry.supp }}">Supp</a>
             {%- else -%}
-            <a href="{{ entry.supp | prepend: '/assets/pdf/' | relative_url }}" class="btn btn-sm z-depth-0" role="button">Supp</a>
+            <a href="{{ entry.supp | prepend: '/assets/pdf/' | relative_url }}">Supp</a>
             {%- endif %}
           {%- endif %}
           {%- if entry.blog %}
-            <a href="{{ entry.blog }}" class="btn btn-sm z-depth-0" role="button">Blog</a>
+            <a href="{{ entry.blog }}">Blog</a>
           {%- endif %}
           {%- if entry.code %}
-            <a href="{{ entry.code }}" class="btn btn-sm z-depth-0" role="button">Code</a>
+            <a href="{{ entry.code }}">Code</a>
           {%- endif %}
           {%- if entry.poster %}
             {% if entry.poster contains '://' -%}
-            <a href="{{ entry.poster }}" class="btn btn-sm z-depth-0" role="button">Poster</a>
+            <a href="{{ entry.poster }}">Poster</a>
             {%- else -%}
-            <a href="{{ entry.poster | prepend: '/assets/pdf/' | relative_url }}" class="btn btn-sm z-depth-0" role="button">Poster</a>
+            <a href="{{ entry.poster | prepend: '/assets/pdf/' | relative_url }}">Poster</a>
             {%- endif %}
           {%- endif %}
           {%- if entry.slides %}
             {% if entry.slides contains '://' -%}
-            <a href="{{ entry.slides }}" class="btn btn-sm z-depth-0" role="button">Slides</a>
+            <a href="{{ entry.slides }}">Slides</a>
             {%- else -%}
-            <a href="{{ entry.slides | prepend: '/assets/pdf/' | relative_url }}" class="btn btn-sm z-depth-0" role="button">Slides</a>
+            <a href="{{ entry.slides | prepend: '/assets/pdf/' | relative_url }}">Slides</a>
             {%- endif %}
           {%- endif %}
           {%- if entry.website %}
-            <a href="{{ entry.website }}" class="btn btn-sm z-depth-0" role="button">Website</a>
+            <a href="{{ entry.website }}">Website</a>
+          {%- endif %}
+
+          {%- if entry.abstract and entry.abstract != blank %}
+            <details name="paper-{{ entry.key | escape }}">
+              <summary>Abstract</summary>
+              <div class="paper-detail"><p>{{ entry.abstract }}</p></div>
+            </details>
+          {%- endif %}
+          {%- if entry.bibtex_show %}
+            <details name="paper-{{ entry.key | escape }}">
+              <summary>BibTeX</summary>
+              <div class="paper-detail">
+                {% highlight bibtex %}{{ entry.bibtex | hideCustomBibtex }}{% endhighlight %}
+              </div>
+            </details>
           {%- endif %}
           </div>
           {% if site.badges %}
@@ -230,18 +239,5 @@
           </div>
           {%- endif %}
 
-          {% if entry.abstract -%}
-          <!-- Hidden abstract block -->
-          <div class="abstract hidden">
-            <p>{{ entry.abstract }}</p>
-          </div>
-          {%- endif -%}
-
-          {% if entry.bibtex_show -%}
-          <!-- Hidden bibtex block -->
-          <div class="bibtex hidden">
-            {% highlight bibtex %}{{ entry.bibtex | hideCustomBibtex }}{% endhighlight %}
-          </div>
-          {%- endif %}
         </div>
       </div>
