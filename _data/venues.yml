@@ -14,6 +14,11 @@
   url: https://www.sigmobile.org/mobicom/2024/
   color: "#00369f"
 
+"CoNEXT 25":
+  url: "https://conferences.sigcomm.org/co-next/2025/#!/home"
+  color: "#2A6BBD"
+  text_color: "#FFFFFF"
+
 "ICDCS 24":
   url: https://icdcs2024.icdcs.org/
   color: "#FF9900"

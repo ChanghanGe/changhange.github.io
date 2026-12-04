@@ -14,12 +14,13 @@
             alt=entry.preview -%}
           {%- endif -%}
         {%- elsif entry.abbr -%}
-          {%- if site.data.venues[entry.abbr] -%}
-            {%- assign venue_style = nil -%}
-            {%- if site.data.venues[entry.abbr].color != blank -%}
-              {%- assign venue_style = site.data.venues[entry.abbr].color | prepend: 'style="background-color:' | append: '"' -%}
-            {%- endif -%}
-            <abbr class="badge" {% if venue_style %}{{venue_style}}{% endif %}><a href="{{site.data.venues[entry.abbr].url}}">{{entry.abbr}}</a></abbr>
+          {%- assign venue = site.data.venues[entry.abbr] -%}
+          {%- if venue -%}
+            {%- capture venue_style -%}
+              {%- if venue.color and venue.color != blank -%}background-color:{{ venue.color }};{%- endif -%}
+              {%- if venue.text_color and venue.text_color != blank -%}color:{{ venue.text_color }};{%- endif -%}
+            {%- endcapture -%}
+            <abbr class="badge"{% if venue_style != blank %} style="{{ venue_style }}"{% endif %}><a href="{{ venue.url }}">{{ entry.abbr }}</a></abbr>
           {%- else -%}
             <abbr class="badge">{{entry.abbr}}</abbr>
           {%- endif -%}

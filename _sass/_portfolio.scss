@@ -448,6 +448,7 @@ body.fixed-top-nav {
 }
 
 .publications ol.bibliography li .abbr abbr {
+  position: relative;
   max-width: 100%;
   padding: 0.3rem 0.55rem;
   border: 1px solid var(--global-divider-color-strong);
@@ -461,6 +462,12 @@ body.fixed-top-nav {
 
 .publications ol.bibliography li .abbr abbr a {
   color: inherit;
+}
+
+.publications ol.bibliography li .abbr abbr a::after {
+  position: absolute;
+  inset: 0;
+  content: "";
 }
 
 .paper-entry {
