@@ -45,6 +45,21 @@
       {% else %}
         {{ content }}
       {% endif %}
+      {% if jekyll.environment == 'production' and page.redirect != true %}
+      <section class="visitor-map" id="visitor-map" aria-labelledby="visitor-map-title">
+        <div class="visitor-map-copy">
+          <h2 id="visitor-map-title">Visitors by country</h2>
+          <p>Flag Counter estimates visitor locations from IP addresses and shows aggregate counts since December 2026.</p>
+          <div class="visitor-map-links">
+            <a href="https://info.flagcounter.com/JbOr">Country totals</a>
+            <a href="https://flagcounter.com/privacy.html">Privacy policy</a>
+          </div>
+        </div>
+        <div class="visitor-map-graphic">
+          <a href="https://info.flagcounter.com/JbOr"><img src="https://s05.flagcounter.com/map/JbOr/size_l/txt_000000/border_CCCCCC/pageviews_0/viewers_3/flags_0/" alt="Flag Counter" border="0"></a>
+        </div>
+      </section>
+      {% endif %}
     </main>
 
     <!-- Footer -->

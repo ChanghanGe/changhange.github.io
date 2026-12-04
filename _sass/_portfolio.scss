@@ -505,6 +505,54 @@ body.fixed-top-nav {
   overflow-x: auto;
 }
 
+.visitor-map {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 31rem);
+  gap: 1.25rem clamp(1.5rem, 5vw, 4rem);
+  align-items: center;
+  margin-top: clamp(3rem, 8vw, 5rem);
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  scroll-margin-top: 82px;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.5rem;
+  background: var(--global-card-bg-color);
+}
+
+.visitor-map h2 {
+  margin: 0 0 0.5rem;
+  color: var(--global-heading-color);
+  font-size: clamp(1.9rem, 4vw, 2.75rem);
+  line-height: 1.1;
+}
+
+.visitor-map-copy p {
+  margin-bottom: 0.85rem;
+}
+
+.visitor-map-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+  font-size: 0.875rem;
+}
+
+.visitor-map-links a {
+  text-decoration: underline;
+  text-decoration-color: var(--global-divider-color-strong);
+}
+
+.visitor-map-graphic a,
+.visitor-map-graphic img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+}
+
+.visitor-map-graphic img {
+  height: auto;
+  border-radius: 0.35rem;
+}
+
 footer.sticky-bottom {
   margin-top: clamp(3rem, 8vw, 5rem) !important;
   padding: 1.65rem 0;
@@ -526,7 +574,8 @@ footer.sticky-bottom .container * {
   }
 
   .research-grid,
-  .bio-grid {
+  .bio-grid,
+  .visitor-map {
     grid-template-columns: 1fr;
   }
 
