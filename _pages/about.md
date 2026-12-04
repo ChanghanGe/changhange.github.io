@@ -64,7 +64,7 @@ social: false
       </li>
       <li>
         <span class="career-year">2020</span>
-        <div><strong>M.Sc., Electrical Engineering</strong><span>UC San Diego</span></div>
+        <div><strong>M.Sc., Electrical Engineering (Communication Theory and Systems)</strong><span>UC San Diego</span></div>
       </li>
       <li>
         <span class="career-year">2018</span>
