@@ -143,7 +143,7 @@ body.fixed-top-nav {
 .about-hero .post-title {
   margin: 0;
   color: var(--global-heading-color);
-  font-size: clamp(3rem, 8vw, 6.1rem);
+  font-size: clamp(2.5rem, 6.5vw, 4.8rem);
   line-height: 1;
 }
 
@@ -649,7 +649,7 @@ footer.sticky-bottom .container * {
   }
 
   .about-hero .post-title {
-    font-size: clamp(2.55rem, 10vw, 3.4rem);
+    font-size: clamp(2.2rem, 8vw, 2.8rem);
   }
 
   .hero-portrait {
