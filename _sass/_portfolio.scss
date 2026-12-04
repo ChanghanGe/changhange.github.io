@@ -81,7 +81,8 @@ body.fixed-top-nav {
 }
 
 .navbar.navbar-light .navbar-nav .nav-item .nav-link {
-  padding: 0.6rem 0.85rem;
+  padding: 0.5rem 0.85rem;
+  border-radius: 999px;
   color: var(--global-text-color-light);
   font-size: 0.875rem;
   font-weight: 500;
@@ -90,8 +91,16 @@ body.fixed-top-nav {
 .navbar.navbar-light .navbar-nav .nav-item .nav-link:hover,
 .navbar.navbar-light .navbar-nav .nav-item .nav-link[aria-current="page"] {
   color: var(--global-theme-color);
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
+  background-color: var(--global-sky-bg-color);
+}
+
+.navbar.navbar-light .navbar-nav .nav-item .nav-link[aria-current="page"] {
+  font-weight: 600;
+}
+
+.navbar.navbar-light .navbar-toggler {
+  border-color: var(--global-divider-color-strong);
+  border-radius: 0.75rem;
 }
 
 #light-toggle {
@@ -102,6 +111,11 @@ body.fixed-top-nav {
   place-items: center;
   border: 1px solid var(--global-divider-color-strong);
   border-radius: 50%;
+  background: var(--global-blush-bg-color);
+}
+
+#light-toggle:hover {
+  border-color: var(--global-blush-color);
 }
 
 #light-toggle .fa-moon,
@@ -112,18 +126,25 @@ body.fixed-top-nav {
 
 .about-hero {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(12rem, 16rem);
-  gap: clamp(2.5rem, 8vw, 6.5rem);
+  grid-template-columns: minmax(0, 1fr) minmax(11rem, 15rem);
+  gap: clamp(1.75rem, 5vw, 4rem);
   align-items: center;
-  padding: clamp(3.5rem, 8vw, 6.5rem) 0;
-  border-bottom: 1px solid var(--global-divider-color-strong);
+  margin-top: clamp(1rem, 4vw, 2.75rem);
+  padding: clamp(2rem, 5vw, 4.2rem) clamp(1.5rem, 5vw, 3.75rem);
+  border: 1px solid var(--global-divider-color);
+  border-radius: clamp(1.25rem, 3vw, 2rem);
+  background:
+    radial-gradient(ellipse at 82% 32%, var(--global-blush-bg-color), transparent 52%),
+    radial-gradient(ellipse at 6% 96%, var(--global-card-bg-color), transparent 58%),
+    linear-gradient(125deg, var(--global-card-bg-color) 8%, var(--global-sky-bg-color));
+  box-shadow: var(--global-card-shadow);
 }
 
 .about-hero .post-title {
   margin: 0;
   color: var(--global-heading-color);
-  font-size: clamp(3.25rem, 9vw, 6.5rem);
-  line-height: 0.98;
+  font-size: clamp(3rem, 8vw, 6.1rem);
+  line-height: 1;
 }
 
 .hero-role {
@@ -154,7 +175,7 @@ body.fixed-top-nav {
   justify-content: center;
   padding: 0.48rem 1rem;
   border: 1px solid var(--global-divider-color-strong);
-  border-radius: 0.4rem;
+  border-radius: 999px;
   color: var(--global-heading-color);
   background: var(--global-card-bg-color);
   font-size: 0.875rem;
@@ -164,6 +185,7 @@ body.fixed-top-nav {
 .hero-button:hover {
   border-color: var(--global-theme-color);
   color: var(--global-theme-color);
+  background: var(--global-sky-bg-color);
   text-decoration: none;
 }
 
@@ -171,6 +193,7 @@ body.fixed-top-nav {
   border-color: var(--global-theme-color);
   color: var(--global-bg-color);
   background: var(--global-theme-color);
+  box-shadow: 0 5px 14px var(--global-theme-shadow);
 }
 
 .hero-button-primary:hover {
@@ -180,6 +203,7 @@ body.fixed-top-nav {
 }
 
 .hero-portrait {
+  justify-self: center;
   width: 100%;
   margin: 0;
   text-align: center;
@@ -191,8 +215,7 @@ body.fixed-top-nav {
   height: auto;
   border: 0.35rem solid var(--global-card-bg-color);
   border-radius: 50%;
-  outline: 1px solid var(--global-divider-color-strong);
-  box-shadow: var(--global-card-shadow);
+  box-shadow: 0 0 0 0.45rem var(--global-blush-bg-color), 0 0 0 0.52rem var(--global-blush-color), var(--global-card-shadow);
 }
 
 .hero-portrait figcaption {
@@ -203,7 +226,7 @@ body.fixed-top-nav {
 
 .research-section,
 .bio-section {
-  padding-top: clamp(2.75rem, 6vw, 4.5rem);
+  padding-top: clamp(2.5rem, 5vw, 3.75rem);
 }
 
 .section-heading {
@@ -249,9 +272,14 @@ body.fixed-top-nav {
   flex-direction: column;
   padding: clamp(1.2rem, 2.8vw, 1.65rem);
   border: 1px solid var(--global-divider-color);
-  border-top: 2px solid var(--global-theme-color);
-  border-radius: 0.5rem;
-  background: var(--global-card-bg-color);
+  border-top: 3px solid var(--global-divider-color-strong);
+  border-radius: 1.15rem;
+  background: linear-gradient(155deg, var(--global-sky-bg-color), var(--global-card-bg-color) 7rem);
+}
+
+.research-card:nth-child(2) {
+  border-top-color: var(--global-blush-color);
+  background: linear-gradient(155deg, var(--global-blush-bg-color), var(--global-card-bg-color) 7rem);
 }
 
 .research-topic {
@@ -344,6 +372,15 @@ body.fixed-top-nav {
   margin-bottom: 2rem;
 }
 
+.post:not(.about-page) > .post-header::after {
+  display: block;
+  width: 4rem;
+  height: 0.25rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--global-divider-color-strong), var(--global-blush-color));
+  content: "";
+}
+
 .post:not(.about-page) > .post-header .post-title {
   margin-bottom: 0.6rem;
   color: var(--global-heading-color);
@@ -377,9 +414,9 @@ body.fixed-top-nav {
 .publication-years a {
   padding: 0.25rem 0.65rem;
   border: 1px solid var(--global-divider-color-strong);
-  border-radius: 0.375rem;
+  border-radius: 999px;
   color: var(--global-heading-color);
-  background: var(--global-card-bg-color);
+  background: var(--global-sky-bg-color);
   font-size: 0.875rem;
   font-variant-numeric: tabular-nums;
 }
@@ -414,9 +451,9 @@ body.fixed-top-nav {
   max-width: 100%;
   padding: 0.3rem 0.55rem;
   border: 1px solid var(--global-divider-color-strong);
-  border-radius: 0.35rem;
+  border-radius: 999px;
   color: var(--global-text-color);
-  background: var(--global-card-bg-color);
+  background: var(--global-sky-bg-color);
   font-size: 0.8125rem;
   font-weight: 500;
   white-space: normal;
@@ -463,7 +500,7 @@ body.fixed-top-nav {
 .paper-actions summary {
   padding: 0.2rem 0.62rem;
   border: 1px solid var(--global-divider-color-strong);
-  border-radius: 0.35rem;
+  border-radius: 999px;
   color: var(--global-text-color);
   background: var(--global-card-bg-color);
   font-size: 0.875rem;
@@ -479,6 +516,7 @@ body.fixed-top-nav {
 .paper-actions summary:hover {
   border-color: var(--global-theme-color);
   color: var(--global-theme-color);
+  background: var(--global-sky-bg-color);
 }
 
 .paper-actions details[open] {
@@ -491,7 +529,7 @@ body.fixed-top-nav {
   margin-top: 0.6rem;
   padding: 0.75rem 1rem;
   border: 1px solid var(--global-divider-color);
-  border-radius: 0.4rem;
+  border-radius: 0.85rem;
   background: var(--global-card-bg-color);
 }
 
@@ -514,8 +552,8 @@ body.fixed-top-nav {
   padding: clamp(1.25rem, 4vw, 2.5rem);
   scroll-margin-top: 82px;
   border: 1px solid var(--global-divider-color);
-  border-radius: 0.5rem;
-  background: var(--global-card-bg-color);
+  border-radius: 1.25rem;
+  background: linear-gradient(135deg, var(--global-sky-bg-color), var(--global-card-bg-color) 55%);
 }
 
 .visitor-map h2 {
@@ -550,7 +588,7 @@ body.fixed-top-nav {
 
 .visitor-map-graphic img {
   height: auto;
-  border-radius: 0.35rem;
+  border-radius: 0.7rem;
 }
 
 footer.sticky-bottom {
@@ -599,20 +637,25 @@ footer.sticky-bottom .container * {
 
   .about-hero {
     grid-template-columns: 1fr;
-    gap: 2rem;
-    padding: 3rem 0 2.5rem;
+    gap: 1.5rem;
+    padding: 1.75rem 1.4rem;
+  }
+
+  .about-hero .post-title {
+    font-size: clamp(2.55rem, 10vw, 3.4rem);
   }
 
   .hero-portrait {
     grid-row: 1;
-    width: 8.5rem;
+    justify-self: start;
+    width: 7.25rem;
     text-align: left;
   }
 
   .hero-portrait figcaption {
     width: max-content;
     max-width: 85vw;
-    margin-top: 0.6rem;
+    margin-top: 0.85rem;
   }
 
   .publications ol.bibliography li .abbr {
