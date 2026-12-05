@@ -18,6 +18,7 @@
   url: "https://conferences.sigcomm.org/co-next/2025/#!/home"
   color: "#2A6BBD"
   text_color: "#FFFFFF"
+  journal_prefix: In
 
 "ICDCS 24":
   url: https://icdcs2024.icdcs.org/

@@ -495,15 +495,31 @@ body.fixed-top-nav {
   line-height: 1.6;
 }
 
+.paper-author-self {
+  font-weight: 700;
+  font-style: italic;
+}
+
 .paper-actions {
   display: flex;
   flex-wrap: wrap;
   gap: 0.4rem 0.55rem;
-  align-items: baseline;
+  align-items: center;
   margin-top: 0.85rem;
 }
 
+.paper-actions--enhanced {
+  flex-wrap: nowrap;
+  overflow-x: auto;
+}
+
+.paper-actions--enhanced > * {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
 .paper-actions > a,
+.paper-actions > button,
 .paper-actions summary {
   padding: 0.2rem 0.62rem;
   border: 1px solid var(--global-divider-color-strong);
@@ -512,6 +528,7 @@ body.fixed-top-nav {
   background: var(--global-card-bg-color);
   font-size: 0.875rem;
   font-weight: 500;
+  line-height: inherit;
 }
 
 .paper-actions summary {
@@ -519,7 +536,34 @@ body.fixed-top-nav {
   cursor: pointer;
 }
 
+.paper-actions > a,
+.paper-actions > button {
+  display: inline-flex;
+  align-items: center;
+}
+
+.paper-actions > button {
+  gap: 0.35em;
+  cursor: pointer;
+}
+
+.paper-actions > button::before {
+  border: 0.28em solid transparent;
+  border-right: 0;
+  border-left-color: currentColor;
+  content: "";
+}
+
+.paper-actions > button[aria-expanded="true"]::before {
+  transform: rotate(90deg);
+}
+
+.paper-actions--enhanced > :focus-visible {
+  outline-offset: -2px;
+}
+
 .paper-actions > a:hover,
+.paper-actions > button:hover,
 .paper-actions summary:hover {
   border-color: var(--global-theme-color);
   color: var(--global-theme-color);
