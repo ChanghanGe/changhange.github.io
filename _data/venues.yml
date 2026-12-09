@@ -30,9 +30,10 @@
 "Technical Report":
   color: "#808080"
 
-"MLNextG 24":
+"MobiCom 24 Workshop":
   url: https://csalab.site/csa/MLNextG24/index.html
-  color: "#32CD32"
+  color: "#00369f"
+  text_color: "#FFFFFF"
 
 "INFOCOM 26":
   url: https://infocom2026.ieee-infocom.org/
@@ -40,6 +41,8 @@
 
 "NSDI 27":
   url: https://www.usenix.org/conference/nsdi27
+  color: "#B71110"
+  text_color: "#FFFFFF"
 
 "TOMPECS":
   url: https://dl.acm.org/journal/tompecs
