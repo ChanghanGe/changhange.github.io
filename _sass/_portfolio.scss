@@ -224,7 +224,6 @@ body.fixed-top-nav {
   font-size: 0.875rem;
 }
 
-.research-section,
 .bio-section {
   padding-top: clamp(2.5rem, 5vw, 3.75rem);
 }
@@ -245,78 +244,13 @@ body.fixed-top-nav {
   line-height: 1.05;
 }
 
-.section-link,
 .bio-copy a {
   text-decoration: underline;
   text-decoration-color: var(--global-divider-color-strong);
 }
 
-.section-link {
-  font-size: 0.875rem;
-  font-weight: 600;
-}
-
-.section-link:hover,
 .bio-copy a:hover {
   text-decoration-color: currentColor;
-}
-
-.research-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1rem;
-}
-
-.research-card {
-  display: flex;
-  flex-direction: column;
-  padding: clamp(1.2rem, 2.8vw, 1.65rem);
-  border: 1px solid var(--global-divider-color);
-  border-top: 3px solid var(--global-divider-color-strong);
-  border-radius: 1.15rem;
-  background: linear-gradient(155deg, var(--global-sky-bg-color), var(--global-card-bg-color) 7rem);
-}
-
-.research-card:nth-child(2) {
-  border-top-color: var(--global-blush-color);
-  background: linear-gradient(155deg, var(--global-blush-bg-color), var(--global-card-bg-color) 7rem);
-}
-
-.research-topic {
-  margin: 0 0 0.55rem;
-  color: var(--global-theme-color);
-  font-size: 0.875rem;
-  font-weight: 600;
-}
-
-.research-card h3 {
-  margin: 0 0 0.55rem;
-  font-family: "Newsreader", Georgia, serif;
-  font-size: 2rem;
-  line-height: 1.1;
-}
-
-.research-card h3 a {
-  color: var(--global-heading-color);
-  text-decoration: underline;
-  text-decoration-color: var(--global-divider-color-strong);
-  text-decoration-thickness: 1px;
-}
-
-.research-card h3 a:hover {
-  color: var(--global-theme-color);
-  text-decoration-color: currentColor;
-}
-
-.research-summary {
-  margin: 0 0 1.15rem;
-}
-
-.research-venue {
-  margin: auto 0 0;
-  color: var(--global-text-color-light);
-  font-size: 0.875rem;
-  font-weight: 500;
 }
 
 .bio-grid {
@@ -662,14 +596,9 @@ footer.sticky-bottom .container * {
     gap: 1.5rem;
   }
 
-  .research-grid,
   .bio-grid,
   .visitor-map {
     grid-template-columns: 1fr;
-  }
-
-  .research-card {
-    padding: 1.25rem;
   }
 }
 

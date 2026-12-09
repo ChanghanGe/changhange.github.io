@@ -17,36 +17,6 @@ selected_papers: false
 social: false
 ---
 
-<section class="research-section" aria-labelledby="research-heading">
-  <div class="section-heading">
-    <h2 id="research-heading">Selected research</h2>
-    <a class="section-link" href="{{ '/publications/' | relative_url }}">All publications</a>
-  </div>
-
-  <div class="research-grid">
-    <article class="research-card">
-      <p class="research-topic">Cellular network optimization</p>
-      <h3><a href="{{ '/publications/' | relative_url }}#10.1145/3570361.3613256">Chroma</a></h3>
-      <p class="research-summary">Learns from past configuration changes to identify settings that can improve performance under similar network conditions.</p>
-      <p class="research-venue">ACM MobiCom · 2023</p>
-    </article>
-
-    <article class="research-card">
-      <p class="research-topic">RF propagation modeling</p>
-      <h3><a href="{{ '/publications/' | relative_url }}#park2026diffusion2">Diffusion2</a></h3>
-      <p class="research-summary">Uses diffusion models to predict radio signal strength from 3D point clouds, from Wi-Fi to millimeter-wave frequencies.</p>
-      <p class="research-venue">CVPR Findings · 2026</p>
-    </article>
-
-    <article class="research-card">
-      <p class="research-topic">mmWave channel estimation</p>
-      <h3><a href="{{ '/publications/' | relative_url }}#10.1145/3565287.3610252">2ACE</a></h3>
-      <p class="research-summary">Uses measurements at multiple resolutions to estimate millimeter-wave channels on commodity 60 GHz Wi-Fi devices.</p>
-      <p class="research-venue">ACM MobiHoc · 2023</p>
-    </article>
-  </div>
-</section>
-
 <section class="bio-section" aria-labelledby="bio-heading">
   <div class="section-heading">
     <h2 id="bio-heading">Background</h2>

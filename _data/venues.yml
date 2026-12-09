@@ -38,6 +38,9 @@
   url: https://infocom2026.ieee-infocom.org/
   color: "#016064"
 
+"NSDI 27":
+  url: https://www.usenix.org/conference/nsdi27
+
 "TOMPECS":
   url: https://dl.acm.org/journal/tompecs
   color: "#B43757"

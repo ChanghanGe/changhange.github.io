@@ -4,7 +4,7 @@ permalink: /publications/
 title: Publications
 description: Research in cellular network optimization, wireless measurement, and mobile systems.
 keywords: Changhan Ge publications, wireless networking research, mobile computing, cellular networks
-years: [2026, 2025, 2024, 2023, 2022, 2019]
+years: [2027, 2026, 2025, 2024, 2023, 2022, 2019]
 nav: true
 nav_order: 1
 ---
