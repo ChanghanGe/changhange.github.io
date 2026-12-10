@@ -238,6 +238,10 @@ defaults:
       path: "assets"
     values:
       sitemap: false
+  - scope:
+      path: "google01b4965dd2672605.html"
+    values:
+      sitemap: false
 
 # -----------------------------------------------------------------------------
 # Jekyll Minifier
